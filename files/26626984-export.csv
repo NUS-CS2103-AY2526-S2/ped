@@ -1,0 +1,20 @@
+Position,Name,Phone,Username,Email,Tags,Availability
+Student,Alex Yeoh,99272750,alexyeoh,alexyeoh@example.com,newtag;another,
+Professors,Bernice Yu,99272758,berniceyu,berniceyu@example.com,needsHelp;course:CS2103T;tut:5;colleagues;tut:10;friends;lab:A01,mon-12-14;mon-16-18;wed-14-16;mon-14-16;mon-18-20
+Teaching Assistant,Yello Bi,83601822,peepeepoopoo,aalidavid@example.com,family,mon-0-23
+Student,Irfan Ibrahim,92492021,irfani,irfan@example.com,classmates,
+Teaching Assistant,Roy Balakrishnan,92624417,royb,royb@example.com,colleagues,
+Student,John Doe,98765432,johndoe123,johnd@example.com,,
+Student,Betsy Crowe,81234567,betsycrowe,betsycrowe@example.com,friend,
+Student,Alex Yeh,91234567,alexyeo,alexyeo@example.com,course:CS2103,
+Student,Dav Li,32223333,avidli,avidli@example.com,lab:B01;tut:12;tut:Z99,
+Student,Dv Li,62223333,asdfavidli,avidli@eeample.com,lab:B01;tut:12;tut:O09,
+Student,Smith (John),81112222,smithj,smithj@example.com,,
+Student,John,88765432,user,hello_world@gmail.comcom,,
+Teaching Assistant,Jane Smith,80603580,janesmith,jane@example.com,,
+Professors,Prof Tan,93334444,proftan,tan@example.com,,
+Student,silly beill y,83601832,username,bernikeyu@example.com,,
+Student,silly seill y,83601831,Esername,bernikiyu@example.com,,
+Student,jilly seill y,82601831,esername,aernikiyu@example.com,,
+Student,hello (John),88765431,useroo,ooo@example.com,,
+Professors,Prof dan,83334444,roftan,atan@example.com,,
